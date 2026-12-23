@@ -1,0 +1,316 @@
+%-------------------------
+% Currículum en LaTeX
+% Autor: Manuel Yahir Basto Martin
+% Basado en: https://github.com/sb2nov/resume
+% Licencia: MIT
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{cmap}
+  \usepackage[T1]{fontenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Latin Modern Roman}
+\fi
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[spanish]{babel}
+\usepackage{tabularx}
+
+\ifPDFTeX
+  \input{glyphtounicode}
+\fi
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Ajuste de márgenes
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.1in}
+\setlength{\footskip}{4.1pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Formato de secciones
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+% Permite que el texto sea legible para sistemas ATS
+\ifPDFTeX
+  \pdfgentounicode=1
+\fi
+
+% Comandos personalizados
+\newcommand{\resumeItem}[1]{
+  \item\small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small #1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small #1 & #2 \\
+  \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubItem}[1]{
+  \resumeItem{#1}
+}
+
+\renewcommand\labelitemii{
+  $\vcenter{\hbox{\tiny$\bullet$}}$
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[
+    leftmargin=0.15in,
+    label={},
+    topsep=1pt,
+    itemsep=0pt,
+    parsep=0pt,
+    partopsep=0pt
+  ]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}\vspace{-3pt}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[
+    leftmargin=0.25in,
+    topsep=3pt,
+    itemsep=1pt,
+    parsep=0pt,
+    partopsep=0pt
+  ]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-4pt}
+}
+
+\begin{document}
+
+% Encabezado
+\begin{center}
+  \textbf{\Huge \scshape Manuel Yahir Basto Martin} \\ \vspace{1pt}
+  \small
+  +52 999 530 4665 $|$
+  \href{mailto:manuelyahirbasto@gmail.com}
+  {\underline{manuelyahirbasto@gmail.com}} $|$
+  \href{https://linkedin.com/in/manuel-yahir-basto}
+  {\underline{linkedin.com/in/manuel-yahir-basto}} $|$
+  \href{https://github.com/ManuelYBM}
+  {\underline{github.com/ManuelYBM}}
+\end{center}
+
+\section{Resumen profesional}
+
+\begin{itemize}[
+  leftmargin=0.15in,
+  label={},
+  topsep=1pt,
+  itemsep=0pt,
+  parsep=0pt,
+  partopsep=0pt
+]
+  \small{
+    \item{
+      Estudiante de Ciencias de la Computación y Finalista Mundial de ICPC con
+      experiencia backend en producción usando TypeScript/Node.js y
+      conocimientos prácticos de Java/Spring Boot. Desarrollo y pruebo flujos
+      de pagos, autenticación y torneos con MySQL y Redis, APIs REST,
+      documentación técnica e integridad de datos.
+    }
+  }
+\end{itemize}
+
+\section{Educación}
+
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Universidad Autónoma de Yucatán (UADY)}
+    {Mérida, Yucatán, México}
+    {Licenciatura en Ciencias de la Computación, promedio: 90/100}
+    {Agosto de 2022 -- Mayo de 2027}
+\resumeSubHeadingListEnd
+
+\section{Honores y reconocimientos}
+
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {
+      \href
+        {https://cphof.org/profile/icpc:Manuel\%20Yahir\%20Basto\%20Martin}
+        {\textbf{\underline{Finalista Mundial de ICPC}}}
+      $|$ \emph{International Collegiate Programming Contest}
+    }
+    {2024 -- Actualidad}
+
+  \resumeItemListStart
+    \resumeItem{
+      Clasifiqué y competí en la 49.ª Final Mundial de ICPC en Bakú, donde la
+      UADY terminó como el equipo mexicano mejor clasificado.
+    }
+
+    \resumeItem{
+      Competí en tres Finales de México de ICPC, con un mejor resultado de 6.º
+      lugar nacional en 2024; clasifiqué dos veces al Campeonato
+      Latinoamericano y obtuve el 13.º lugar regional en 2025.
+    }
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Experiencia}
+
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Practicante de Ingeniería de Software}
+    {Agosto de 2025 -- Actualidad}
+    {
+      \href{https://amigosxeldomino.com/}
+      {\underline{Amigos por el Dominó}}
+    }
+    {Mérida, Yucatán, México}
+
+  \resumeItemListStart
+    \resumeItem{
+      Desarrollo servicios en TypeScript e interfaces React/HTML para una
+      plataforma de torneos en producción, incluyendo flujos de capacidad por
+      evento, persistencia y filtrado de repeticiones, y pruebas automatizadas
+      seguras ante migraciones sobre MySQL y Redis.
+    }
+
+    \resumeItem{
+      Reforcé los pagos con PayPal para aproximadamente 250 miembros mediante
+      validación de órdenes y bloqueo de identificadores reutilizados; añadí
+      autorización JWT y controles de acceso por cuenta con pruebas automáticas.
+    }
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Proyectos}
+
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {
+      \href{https://github.com/ManuelYBM/astro-ai-rag}
+      {\textbf{\underline{Astro AI -- Asistente RAG}}}
+      $|$ \emph{Python, FastAPI, ChromaDB, Gemini}
+    }
+    {Nov. de 2026 -- Actualidad}
+
+  \resumeItemListStart
+    \resumeItem{
+      Construí un asistente RAG sobre 59 documentos recuperables, generando
+      120 embeddings de Google AI en ChromaDB y respuestas en español
+      respaldadas por citas validadas.
+    }
+
+    \resumeItem{
+      Implementé ingesta reproducible, carga de TXT/Markdown/PDF, abstención
+      ante baja confianza, búsqueda vectorial persistente y 39 pruebas
+      automáticas de recuperación, API e interfaz Streamlit.
+    }
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Certificaciones}
+
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Certificado de Fundamentos de Agentes} $|$
+    \emph{Curso de Agentes de IA de Hugging Face}}
+    {2026}
+
+  \resumeProjectHeading
+    {\textbf{Certificado de Finalización} $|$
+    \emph{Curso de Agentes de IA de Hugging Face}}
+    {2026}
+\resumeSubHeadingListEnd
+
+\section{Liderazgo}
+
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Mentor Principal de Programación Competitiva}
+    {Febrero de 2024 -- Actualidad}
+    {Olimpiada Mexicana de Informática Yucatán}
+    {Yucatán, México}
+
+  \resumeItemListStart
+    \resumeItem{
+      Lidero el proceso estatal de entrenamiento y selección de OMI Yucatán,
+      coordinando mentores y ayudando a seleccionar cuatro representantes de
+      más de 20,000 estudiantes.
+    }
+
+    \resumeItem{
+      Diseño entrenamientos, concursos y problemas, y preparo estudiantes
+      desde nivel principiante hasta la etapa nacional, incluyendo alumnos que
+      posteriormente formaron parte del equipo mexicano para la IOI.
+    }
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Habilidades técnicas}
+
+\begin{itemize}[
+  leftmargin=0.15in,
+  label={},
+  topsep=1pt,
+  itemsep=0pt,
+  parsep=0pt,
+  partopsep=0pt
+]
+  \small{
+    \item{
+      \textbf{Lenguajes de programación}{: Java, TypeScript, JavaScript, Python,
+      SQL, C++, HTML/CSS, C} \\[1pt]
+
+      \textbf{Backend y frameworks}{: Spring Boot, Node.js, Express, FastAPI,
+      APIs REST, Prisma ORM, Socket.IO} \\[1pt]
+
+      \textbf{Bases de datos y herramientas}{: MySQL, PostgreSQL, Redis,
+      ChromaDB, Gemini, RAG, Docker, Git, Linux, WebSockets, JWT, CI/CD}
+    }
+  }
+\end{itemize}
+
+\end{document}
